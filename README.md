@@ -24,6 +24,29 @@ Backend:
 Database:
 - MongoDB
 
+## Installation
+
+### Frontend
+
+```bash
+cd to-do
+npm install
+npm run dev
+```
+
+### Backend
+
+```bash
+cd jiback
+npm install
+node server.js
+```
+
+## Repository
+
+https://github.com/sakthisuresh714-000/trello-clone
+
+
 ## Author
 
 Sakthi
